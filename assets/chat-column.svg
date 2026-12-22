@@ -1,84 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
   <defs>
-    <!-- Feathered obsidian-void reading-column shield keeping prose, tables & code completely unobstructed -->
+    <!-- Silky-smooth wide-feathered obsidian-void atmospheric veil (matches #090B0F, zero hard seams) -->
     <linearGradient id="colVeil" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#090B0F" stop-opacity="0"/>
-      <stop offset="3.5%" stop-color="#090B0F" stop-opacity="0.62"/>
-      <stop offset="7%" stop-color="#090B0F" stop-opacity="0.92"/>
-      <stop offset="50%" stop-color="#090B0F" stop-opacity="0.95"/>
-      <stop offset="93%" stop-color="#090B0F" stop-opacity="0.92"/>
-      <stop offset="96.5%" stop-color="#090B0F" stop-opacity="0.62"/>
+      <stop offset="5%" stop-color="#090B0F" stop-opacity="0.36"/>
+      <stop offset="12%" stop-color="#090B0F" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#090B0F" stop-opacity="0.80"/>
+      <stop offset="88%" stop-color="#090B0F" stop-opacity="0.72"/>
+      <stop offset="95%" stop-color="#090B0F" stop-opacity="0.36"/>
       <stop offset="100%" stop-color="#090B0F" stop-opacity="0"/>
     </linearGradient>
-
-    <!-- Ultra-soft outer-gutter telemetry washes (strictly 0..3.4% and 96.6..100%) -->
-    <linearGradient id="leftEdgeAmber" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="edgeWarmL" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#E5A93B" stop-opacity="0.045"/>
-      <stop offset="65%" stop-color="#E5A93B" stop-opacity="0.015"/>
       <stop offset="100%" stop-color="#E5A93B" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="rightEdgeCyan" x1="1" y1="0" x2="0" y2="0">
+    <linearGradient id="edgeCoolR" x1="1" y1="0" x2="0" y2="0">
       <stop offset="0%" stop-color="#5FD8F0" stop-opacity="0.045"/>
-      <stop offset="65%" stop-color="#5FD8F0" stop-opacity="0.015"/>
       <stop offset="100%" stop-color="#5FD8F0" stop-opacity="0"/>
-    </linearGradient>
-
-    <!-- Vertical gutter rail gradients -->
-    <linearGradient id="railLineL" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#8C9BA8" stop-opacity="0"/>
-      <stop offset="16%" stop-color="#E5A93B" stop-opacity="0.16"/>
-      <stop offset="50%" stop-color="#8C9BA8" stop-opacity="0.13"/>
-      <stop offset="84%" stop-color="#E5A93B" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#8C9BA8" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="railLineR" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#8C9BA8" stop-opacity="0"/>
-      <stop offset="16%" stop-color="#5FD8F0" stop-opacity="0.16"/>
-      <stop offset="50%" stop-color="#8C9BA8" stop-opacity="0.13"/>
-      <stop offset="84%" stop-color="#5FD8F0" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#8C9BA8" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
   <style><![CDATA[
-    @keyframes railBreathe {
-      0%, 100% { opacity: 0.68; }
-      50%      { opacity: 1.00; }
-    }
-    @keyframes edgeWashBreathe {
+    @keyframes edgeBreathe {
       0%, 100% { opacity: 0.65; }
       50%      { opacity: 1.00; }
     }
-    .telemetry-rail {
-      animation: railBreathe 9s ease-in-out infinite;
-    }
     .edge-wash {
-      animation: edgeWashBreathe 11s ease-in-out infinite;
+      animation: edgeBreathe 9s ease-in-out infinite;
     }
     @media (prefers-reduced-motion: reduce) {
-      .telemetry-rail, .edge-wash {
+      .edge-wash {
         animation: none !important;
-        opacity: 0.78;
+        opacity: 0.72;
       }
     }
   ]]></style>
 
-  <!-- Feathered obsidian-void reading column shield -->
   <rect x="0" y="0" width="1000" height="1000" fill="url(#colVeil)"/>
-
-  <!-- Ultra-soft amber/cyan washes strictly inside outer 3.4% gutter padding -->
-  <rect class="edge-wash" x="0" y="0" width="34" height="1000" fill="url(#leftEdgeAmber)"/>
-  <rect class="edge-wash" x="966" y="0" width="34" height="1000" fill="url(#rightEdgeCyan)"/>
-
-  <!-- Non-scaling vertical telemetry gutter hairlines -->
-  <line class="telemetry-rail" x1="18" y1="55" x2="18" y2="945" stroke="url(#railLineL)" stroke-width="1" vector-effect="non-scaling-stroke"/>
-  <line class="telemetry-rail" x1="982" y1="55" x2="982" y2="945" stroke="url(#railLineR)" stroke-width="1" vector-effect="non-scaling-stroke"/>
-
-  <!-- Subtle top & bottom calibration bracket ticks strictly inside outer gutters -->
-  <g class="telemetry-rail" stroke-width="1" vector-effect="non-scaling-stroke">
-    <line x1="14" y1="80" x2="22" y2="80" stroke="#E5A93B" stroke-opacity="0.18"/>
-    <line x1="14" y1="920" x2="22" y2="920" stroke="#E5A93B" stroke-opacity="0.18"/>
-    <line x1="978" y1="80" x2="986" y2="80" stroke="#5FD8F0" stroke-opacity="0.18"/>
-    <line x1="978" y1="920" x2="986" y2="920" stroke="#5FD8F0" stroke-opacity="0.18"/>
-  </g>
+  <rect class="edge-wash" x="0" y="0" width="32" height="1000" fill="url(#edgeWarmL)"/>
+  <rect class="edge-wash" x="968" y="0" width="32" height="1000" fill="url(#edgeCoolR)"/>
 </svg>

@@ -2,6 +2,13 @@
 
 All notable changes to **New Eden Telemetry** are documented in this file.
 
+## [Unreleased]
+
+### Changed
+- Reframed `assets/home.svg` (`404.6 KiB`, `quality=94` WebP) and `assets/chat-backdrop.svg` (`268.9 KiB`, `quality=94` WebP) for `4:3`–`16:9` safe cropping with pixel-locked overlays so the left stargate, right Keepstar citadel, and glowing amber docking bay stay unclipped beside a `240px` sidebar.
+- Replaced steep veil stops and vertical gutter hairlines in `assets/chat-column.svg` (`1.8 KiB`) with a silky wide-feathered `#090B0F` atmospheric veil (`0% → 36% @ 5% → 72% @ 12% → 80% @ 50%`) and subtle outer-edge amber/cyan washes.
+- Re-rendered `docs/home-preview.png` and `docs/chat-preview.png` (`1440×900`) with clean placeholder/engineering copy (removing the internal QA prompt), crisper `13.5px` monospace code typography, and roomier sidebar preset pill spacing.
+
 ## [1.0.0] - 2026-12-22
 
 ### Added
