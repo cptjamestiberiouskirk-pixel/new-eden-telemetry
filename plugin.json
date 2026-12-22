@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "new-eden-telemetry",
+  "displayName": "New Eden Telemetry",
+  "description": "EVE Online-inspired dark space-sim theme with obsidian surfaces, amber-gold & cyan accents, WCAG AA Prism syntax, and animated citadel SVG wallpapers.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Jim Burke",
+    "url": "https://github.com/cptjamestiberiouskirk-pixel"
+  },
+  "homepage": "https://github.com/cptjamestiberiouskirk-pixel/new-eden-telemetry#readme",
+  "repository": "https://github.com/cptjamestiberiouskirk-pixel/new-eden-telemetry",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "dark-theme",
+    "space-sim",
+    "eve-online",
+    "animated-wallpaper",
+    "wcag-aa"
+  ],
+  "suggestedPrompts": [
+    "Tune the New Eden Telemetry wallpaper brightness or orbital reticle opacity",
+    "Create a matching orbital-daylight Light mode variant for New Eden Telemetry",
+    "Customize the New Eden Telemetry amber-gold and cyan Prism syntax colors"
+  ]
+}

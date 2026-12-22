@@ -1,0 +1,62 @@
+{
+  "id": "new-eden-telemetry",
+  "label": "New Eden Telemetry",
+  "mode": "dark",
+  "seeds": {
+    "background": "#090B0F",
+    "foreground": "#E4E8EE",
+    "primary": "#E5A93B",
+    "primaryForeground": "#090B0F",
+    "codeForeground": "#F2BE5C",
+    "sidebar": "#06080C",
+    "card": "#11151C",
+    "homeGlow": "#E5A93B26",
+    "border": "#8C9BA82B",
+    "cardBorder": "#8C9BA83D",
+    "link": "#5FD8F0",
+    "success": "#5CD6A4",
+    "warning": "#F2B449",
+    "error": "#F26D6D",
+    "sidebarStrong": "#030407",
+    "cardStrong": "#161B24",
+    "borderStrong": "#A3B3C259",
+    "cardBorderStrong": "#E5A93B6B"
+  },
+  "syntax": {
+    "comment": "#7B8C9E",
+    "punctuation": "#9BA9B8",
+    "property": "#8BE0F2",
+    "deleted": "#F26D6D",
+    "inserted": "#5CD6A4",
+    "tag": "#F08378",
+    "constant": "#B4C6F8",
+    "number": "#F29B56",
+    "string": "#7AD8AC",
+    "attrName": "#EAB760",
+    "builtin": "#8AC2F8",
+    "operator": "#D9B16C",
+    "variable": "#E4E8EE",
+    "attrValue": "#7AD8AC",
+    "keyword": "#E5A93B",
+    "function": "#5FD8F0",
+    "className": "#F6D38B",
+    "regex": "#63DFD2"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-backdrop.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
